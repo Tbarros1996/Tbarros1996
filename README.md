@@ -1,35 +1,118 @@
-## About Me:
 
-Hello,
+<h1 align="center">Thiago Barros</h1>
 
-My name is Thiago. Welcome my github profile.
+<h3 align="center">
+Mechanical Engineering
+</h3>
 
-I am a mechanical engineering student. I have created projects in my academic life in the areas of machine design and computational fluid dynamics.
+<p align="center">
+  <img src="https://github.com/Tbarros1996/Tbarros1996/blob/main/engenheiro.gif" width="400">
+</p>
 
-🏠 - Recife - Pernambuco - Brazil
+<p align="center">
+Mathematical modeling, statistical methods and numerical simulation.
+</p>
 
-👨‍🎓 - Mechanical Engineering 
+<p align="center">
+  <a href="https://br.linkedin.com/in/tbarrostec336">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white">
+  </a>
+  <a href="https://www.kaggle.com/tbarros1996">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white">
+  </a>
+  <a href="https://stackoverflow.com/users/16546652/thiago-barros">
+    <img src="https://img.shields.io/badge/Stack_Overflow-F48024?style=flat&logo=stackoverflow&logoColor=white">
+  </a>
+</p>
 
-## My Links:
+---
 
-[![alttext](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/tbarrostec336)
-[![alttext](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCeGxsbFIdCEmaoYIMko4Xwg)
-[![Kaggle](https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/tbarros1996)
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/16546652/thiago-barros)
+## Computational Mathematics
 
-## My Skills
+Mathematical methods and computational techniques for solving engineering problems, numerical analysis and physical system modeling.
 
-[![My Skills](https://skillicons.dev/icons?i=latex,matlab,py,c,octave,r,cpp,sqlite,pycharm,vscode,windows,linux,discord,autocad,arduino)](https://skillicons.dev)
+- Numerical Methods
+- Mathematical Modeling
+- Scientific Computing
+- Linear Algebra
+- Differential Equations
+- Numerical Integration
+- Optimization
+- Computational Algorithms
 
-[![Thiago Barros GitHub stats](https://github-readme-stats.vercel.app/api?username=Tbarros1996&theme=transparent)](https://github.com/Tbarros1996/github-readme-stats)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,matlab,cpp,c,octave,latex" />
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Tbarros1996&theme=transparent)
-                           
+---
 
-## Interests/Works
- - Software Development
- - Games
- - Data Science
- - CAE/CAD
- - Math, Physics, Enginering and Astronomy
+## Statistics
+
+Statistical methods for data analysis, probabilistic modeling, uncertainty quantification and engineering decision-making.
+
+- Probability Theory
+- Statistical Inference
+- Regression Analysis
+- Hypothesis Testing
+- Experimental Design (DOE)
+- Reliability & Survival Analysis
+- Statistical Process Control
+- Data Visualization
+
+<p>
+  <img src="https://skillicons.dev/icons?i=r,python" />
+</p>
+
+---
+
+## Computer-Aided Engineering (CAE)
+
+Computational methods for mechanical engineering, numerical simulation and analysis of physical systems.
+
+- Computational Fluid Dynamics (CFD)
+- Finite Element Analysis (FEA)
+- Fluid Mechanics
+- Heat Transfer
+- Thermodynamics
+- Structural Analysis
+- Numerical Simulation
+- Mechanical Design
+
+<p>
+  <img src="https://skillicons.dev/icons?i=matlab,python,autocad,solidworks" />
+</p>
+
+---
+
+## Tools & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,r,matlab,c,cpp,sqlite,latex,git,github,vscode,linux,windows" />
+</p>
+
+<p align="center">
+  <code>ANSYS</code> · <code>SolidWorks</code> · <code>Siemens NX</code> · <code>Octave</code> · <code>Power BI</code> · <code>Grafana</code> · <code>JASP</code> · <code>Minitab</code>
+</p>
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tbarros1996&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tbarros1996&layout=compact&theme=transparent&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Mathematics, statistics and numerical methods applied to engineering.</i>
+</p>
+
+---
+
+<p align="center">
+  <i>Engineering problems approached through mathematics, computation and data.</i>
+</p>
+
 
