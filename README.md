@@ -105,10 +105,6 @@ Computational methods for mechanical engineering, numerical simulation and analy
 
 ---
 
-<p align="center">
-  <i>Mathematics, statistics and numerical methods applied to engineering.</i>
-</p>
-
 ---
 
 <p align="center">
