@@ -5,9 +5,6 @@
 Mechanical Engineering
 </h3>
 
-<p align="center">
-  <img src="https://github.com/Tbarros1996/Tbarros1996/blob/main/engenheiro.gif" width="400">
-</p>
 
 <p align="center">
 Mathematical modeling, statistical methods and numerical simulation.
@@ -41,7 +38,7 @@ Mathematical methods and computational techniques for solving engineering proble
 - Computational Algorithms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,matlab,cpp,c,octave,latex" />
+  <img src="https://skillicons.dev/icons?i=python,matlab,c,octave,latex" />
 </p>
 
 ---
